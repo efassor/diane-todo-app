@@ -1,0 +1,20 @@
+{
+  "name": "todo-app",
+  "version": "0.1.0",
+  "description": "Modern mobile-first to-do list app with voice input via Gemini",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "api"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --parallel",
+    "build": "npm run build --workspaces",
+    "start": "npm start --workspace=api",
+    "lint": "npm run lint --workspaces",
+    "type-check": "npm run type-check --workspaces"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
